@@ -1,0 +1,33 @@
+.works-gallery {
+  padding: var(--section-padding);
+  background: var(--color-section-alt);
+}
+
+.works-gallery-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.works-gallery h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 32px;
+  text-align: center;
+  color: var(--color-primary);
+}
+
+.works-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+@media (max-width: 768px) {
+  .works-gallery h2 {
+    font-size: 1.6rem;
+  }
+
+  .works-grid {
+    grid-template-columns: 1fr;
+  }
+}
