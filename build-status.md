@@ -23,7 +23,7 @@
 - [x] 09 Rates & Availability
 - [x] 10 Contact & Footer
 - [x] 11 Responsive Polish
-- [ ] 12 Final Proof & Deploy
+- [x] 12 Final Proof & Deploy
 
 ## Completed phases
 
@@ -36,8 +36,6 @@
 - [x] Build
 
 ## In progress
-
-- [ ] Deploy
 
 ## Blockers
 
@@ -72,4 +70,4 @@
 
 ## Live URL
 
-Pending deployment
+https://andrea-boban-portfolio.vercel.app/

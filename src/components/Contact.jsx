@@ -1,9 +1,8 @@
 import './Contact.css'
 
 const socialLinks = [
-  { label: 'Instagram', href: 'https://instagram.com/yourhandle', icon: '📸' },
-  { label: 'Email', href: 'mailto:your-email@example.com', icon: '✉️' },
-  { label: 'WhatsApp', href: 'https://wa.me/yournumber', icon: '💬' },
+  { label: 'Email', href: 'mailto:andrea13boban@gmail.com', icon: '✉️' },
+  { label: 'Phone', href: 'tel:+601137985022', icon: '📞' },
 ]
 
 function Contact() {
@@ -11,15 +10,13 @@ function Contact() {
     <section id="contact" className="contact">
       <div className="contact-inner">
         <h2>Get in Touch</h2>
-        <p className="contact-subtitle">Available for gigs, projects, and collaborations</p>
+        <p className="contact-subtitle">Available for part-time, freelance, and collaborations</p>
         <div className="contact-links">
           {socialLinks.map(link => (
             <a
               key={link.label}
               href={link.href}
               className="contact-link"
-              target="_blank"
-              rel="noopener noreferrer"
             >
               <span>{link.icon}</span>
               {link.label}
