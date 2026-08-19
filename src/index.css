@@ -1,23 +1,23 @@
 :root {
-  --color-bg: #F0F8FF;
-  --color-text: #0A1628;
-  --color-text-muted: #2C3E5A;
-  --color-primary: #1E90FF;
-  --color-primary-hover: #1C7ED6;
-  --color-accent: #00B4D8;
-  --color-accent-hover: #0096C7;
-  --color-card-bg: #FFFFFF;
-  --color-border: #B8D4F0;
-  --color-nav-bg: rgba(240, 248, 255, 0.95);
-  --color-section-alt: #E0F0FF;
-  --color-hero-bg: #030B1A;
-  --color-hero-text: #F0F8FF;
-  --color-timeline-line: #1E90FF;
-  --color-timeline-dot: #00B4D8;
+  --color-bg: #FFFFFF;
+  --color-text: #1A1A1A;
+  --color-text-muted: #5A5A5A;
+  --color-primary: #7BB8E8;
+  --color-primary-hover: #6AA8D8;
+  --color-accent: #A8D8FF;
+  --color-accent-hover: #96C8EE;
+  --color-card-bg: #F8FAFC;
+  --color-border: #E2E8F0;
+  --color-nav-bg: rgba(255, 255, 255, 0.95);
+  --color-section-alt: #F0F6FC;
+  --color-hero-bg: #000000;
+  --color-hero-text: #FFFFFF;
+  --color-timeline-line: #7BB8E8;
+  --color-timeline-dot: #A8D8FF;
 
   --font-primary: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
   --max-width: 1100px;
-  --section-padding: 80px 24px;
+  --section-padding: 100px 24px;
 
   font-family: var(--font-primary);
   color-scheme: light;
@@ -25,26 +25,26 @@
 
 @media (max-width: 768px) {
   :root {
-    --section-padding: 48px 20px;
+    --section-padding: 60px 20px;
   }
 }
 
 [data-theme="dark"] {
-  --color-bg: #030B1A;
-  --color-text: #E8F4FF;
-  --color-text-muted: #8CB4D8;
-  --color-primary: #1E90FF;
-  --color-primary-hover: #4DA8FF;
-  --color-accent: #00B4D8;
-  --color-accent-hover: #48CAE4;
-  --color-card-bg: #0A1628;
-  --color-border: #1A3A5C;
-  --color-nav-bg: rgba(3, 11, 26, 0.95);
-  --color-section-alt: #0A1628;
-  --color-hero-bg: #030B1A;
-  --color-hero-text: #F0F8FF;
-  --color-timeline-line: #1E90FF;
-  --color-timeline-dot: #00B4D8;
+  --color-bg: #000000;
+  --color-text: #F0F0F0;
+  --color-text-muted: #999999;
+  --color-primary: #7BB8E8;
+  --color-primary-hover: #8EC8F2;
+  --color-accent: #A8D8FF;
+  --color-accent-hover: #B8E2FF;
+  --color-card-bg: #0D0D0D;
+  --color-border: #1A1A1A;
+  --color-nav-bg: rgba(0, 0, 0, 0.95);
+  --color-section-alt: #0D0D0D;
+  --color-hero-bg: #000000;
+  --color-hero-text: #FFFFFF;
+  --color-timeline-line: #7BB8E8;
+  --color-timeline-dot: #A8D8FF;
 
   color-scheme: dark;
 }
@@ -79,7 +79,7 @@ main {
 
 ::selection {
   background-color: var(--color-primary);
-  color: #FFFFFF;
+  color: #000000;
 }
 
 :focus-visible {

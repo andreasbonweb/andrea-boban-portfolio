@@ -47,7 +47,7 @@
 .hero-cta {
   display: inline-block;
   background: var(--color-primary);
-  color: #fff;
+  color: #000000;
   font-size: 1rem;
   font-weight: 600;
   padding: 14px 36px;
