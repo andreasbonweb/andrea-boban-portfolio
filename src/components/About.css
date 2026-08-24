@@ -1,8 +1,12 @@
 .about {
   padding: var(--section-padding);
-  max-width: var(--max-width);
   margin: 0 auto;
   background: var(--color-section-alt);
+}
+
+.about-grid {
+  max-width: 920px;
+  margin: 0 auto;
 }
 
 .about h2 {

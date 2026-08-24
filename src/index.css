@@ -37,30 +37,8 @@
   }
 }
 
-[data-theme="dark"] {
-  --color-bg: #0B0B0B;
-  --color-text: #F5F2EA; /* light cream */
-  --color-text-muted: #B5B0A5;
 
-  --color-primary: #C41E24;
-  --color-primary-hover: #D43B40;
-
-  --color-accent: #D4AF37;
-  --color-accent-hover: #F0C857;
-
-  --color-card-bg: #0F0F0F;
-  --color-border: #232323;
-  --color-nav-bg: rgba(11, 11, 11, 0.92);
-  --color-section-alt: #121212;
-
-  --color-hero-bg: #000000;
-  --color-hero-text: #FFFFFF;
-
-  --color-timeline-line: var(--color-primary);
-  --color-timeline-dot: var(--color-accent);
-
-  color-scheme: dark;
-}
+/* KDBM Lite redo: apple-style white + black only (no dark mode) */
 
 *, *::before, *::after {
   box-sizing: border-box;

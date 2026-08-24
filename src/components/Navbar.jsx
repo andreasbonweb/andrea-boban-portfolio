@@ -10,7 +10,7 @@ const navLinks = [
   { label: 'Contact', href: '#contact' },
 ]
 
-function Navbar({ theme, onToggleTheme }) {
+function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false)
 
   const handleLinkClick = () => {
@@ -36,15 +36,6 @@ function Navbar({ theme, onToggleTheme }) {
               <a href={link.href} onClick={handleLinkClick}>{link.label}</a>
             </li>
           ))}
-          <li>
-            <button
-              className="theme-toggle"
-              onClick={onToggleTheme}
-              aria-label="Toggle theme"
-            >
-              {theme === 'light' ? '🌙' : '☀️'}
-            </button>
-          </li>
           <li>
             <a href="#contact" className="hire-btn" onClick={handleLinkClick}>Hire Me</a>
           </li>

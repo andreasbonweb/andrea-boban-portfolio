@@ -11,12 +11,9 @@ function CategoryPage({ categoryKey }) {
   // categoryKey is captured from the URL, but Works filtering logic comes later.
   return (
     <>
-      <div style={{ paddingTop: 72, maxWidth: 1100, margin: '0 auto', width: '100%' }}>
-        <p style={{ padding: '0 24px' }}>Category: {categoryKey ?? 'home'}</p>
-      </div>
       <Hero />
       <About />
-      <WorksGallery />
+      <WorksGallery categoryKey={categoryKey} />
       <Timeline />
       <Achievements />
       <Rates />
