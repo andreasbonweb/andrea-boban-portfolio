@@ -1,5 +1,9 @@
 .about {
   padding: var(--section-padding);
+  background: var(--color-section-alt);
+}
+
+.about-inner {
   max-width: var(--max-width);
   margin: 0 auto;
 }
@@ -10,6 +14,11 @@
   margin-bottom: 32px;
   text-align: center;
   color: var(--color-primary);
+}
+
+.about-content {
+  max-width: 680px;
+  margin: 0 auto;
 }
 
 .about p {
