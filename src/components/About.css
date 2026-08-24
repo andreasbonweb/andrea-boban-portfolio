@@ -4,16 +4,17 @@
   margin: 0 auto;
 }
 
-.about-content {
-  max-width: 720px;
-  margin: 0 auto;
-}
-
 .about h2 {
   font-size: 2rem;
   font-weight: 700;
   margin-bottom: 32px;
+  text-align: center;
   color: var(--color-primary);
+}
+
+.about-content {
+  max-width: 720px;
+  margin: 0 auto;
 }
 
 .about p {
