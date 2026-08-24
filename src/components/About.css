@@ -12,11 +12,6 @@
   color: var(--color-primary);
 }
 
-.about-content {
-  max-width: 720px;
-  margin: 0 auto;
-}
-
 .about p {
   font-size: 1.05rem;
   line-height: 1.9;
