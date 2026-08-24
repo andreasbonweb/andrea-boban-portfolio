@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import Navbar from './components/Navbar.jsx'
 import Hero from './components/Hero.jsx'
-import About from './components/About.jsx'
 import WorksGallery from './components/WorksGallery.jsx'
 import Timeline from './components/Timeline.jsx'
 import Achievements from './components/Achievements.jsx'
@@ -22,7 +21,6 @@ function App() {
 
       <main style={{ marginTop: '64px' }}>
         <Hero />
-        <About />
         <WorksGallery />
         <Timeline />
         <Achievements />
