@@ -42,6 +42,13 @@
   font-size: 0.95rem;
   font-weight: 500;
   transition: all 0.2s;
+
+  min-height: 44px;
+}
+
+.contact-link:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
 }
 
 .contact-link:hover {

@@ -54,6 +54,8 @@
   border-radius: 6px;
   transition: background 0.2s;
   color: var(--color-text);
+  min-height: 44px;
+  min-width: 44px;
 }
 
 .theme-toggle:hover,
@@ -69,6 +71,7 @@
   padding: 8px 20px;
   border-radius: 6px;
   text-decoration: none;
+  min-height: 44px;
 }
 
 .hire-btn:hover {
@@ -83,6 +86,14 @@
   font-size: 1.5rem;
   color: var(--color-text);
   padding: 8px;
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.navbar a:focus-visible,
+.navbar button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
 }
 
 @media (max-width: 768px) {

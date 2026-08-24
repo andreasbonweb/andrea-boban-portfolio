@@ -73,4 +73,27 @@
   .timeline h2 {
     font-size: 1.6rem;
   }
+
+  .timeline-list {
+    padding-left: 28px;
+  }
+
+  .timeline-list::before {
+    left: 10px;
+  }
+
+  .timeline-dot {
+    left: -28px;
+    width: 12px;
+    height: 12px;
+    border-width: 3px;
+  }
+
+  .timeline-year {
+    font-size: 0.8rem;
+  }
+
+  .timeline-title {
+    font-size: 1.05rem;
+  }
 }

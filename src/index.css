@@ -1,19 +1,27 @@
 :root {
+  /* White premium minimal: mostly white surfaces, controlled accents */
   --color-bg: #FFFFFF;
-  --color-text: #1A1A1A;
-  --color-text-muted: #5A5A5A;
-  --color-primary: #7BB8E8;
-  --color-primary-hover: #6AA8D8;
-  --color-accent: #A8D8FF;
-  --color-accent-hover: #96C8EE;
-  --color-card-bg: #F8FAFC;
-  --color-border: #E2E8F0;
-  --color-nav-bg: rgba(255, 255, 255, 0.95);
-  --color-section-alt: #F0F6FC;
-  --color-hero-bg: #000000;
+  --color-text: #141414;
+  --color-text-muted: #5B5B5B;
+
+  /* Primary reserved for interactive elements */
+  --color-primary: #C41E24; /* cherry red */
+  --color-primary-hover: #A9171D;
+
+  /* Secondary accent reserved for small highlights (icons, dots, subtle borders) */
+  --color-accent: #D4AF37; /* gold */
+  --color-accent-hover: #B98E1F;
+
+  --color-card-bg: #FFFFFF;
+  --color-border: #E7E7E7;
+  --color-nav-bg: rgba(255, 255, 255, 0.92);
+  --color-section-alt: #FAF8F5; /* off-white */
+
+  --color-hero-bg: #141414;
   --color-hero-text: #FFFFFF;
-  --color-timeline-line: #7BB8E8;
-  --color-timeline-dot: #A8D8FF;
+
+  --color-timeline-line: var(--color-primary);
+  --color-timeline-dot: var(--color-accent);
 
   --font-primary: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
   --max-width: 1100px;
@@ -30,21 +38,26 @@
 }
 
 [data-theme="dark"] {
-  --color-bg: #000000;
-  --color-text: #F0F0F0;
-  --color-text-muted: #999999;
-  --color-primary: #7BB8E8;
-  --color-primary-hover: #8EC8F2;
-  --color-accent: #A8D8FF;
-  --color-accent-hover: #B8E2FF;
-  --color-card-bg: #0D0D0D;
-  --color-border: #1A1A1A;
-  --color-nav-bg: rgba(0, 0, 0, 0.95);
-  --color-section-alt: #0D0D0D;
+  --color-bg: #0B0B0B;
+  --color-text: #F5F2EA; /* light cream */
+  --color-text-muted: #B5B0A5;
+
+  --color-primary: #C41E24;
+  --color-primary-hover: #D43B40;
+
+  --color-accent: #D4AF37;
+  --color-accent-hover: #F0C857;
+
+  --color-card-bg: #0F0F0F;
+  --color-border: #232323;
+  --color-nav-bg: rgba(11, 11, 11, 0.92);
+  --color-section-alt: #121212;
+
   --color-hero-bg: #000000;
   --color-hero-text: #FFFFFF;
-  --color-timeline-line: #7BB8E8;
-  --color-timeline-dot: #A8D8FF;
+
+  --color-timeline-line: var(--color-primary);
+  --color-timeline-dot: var(--color-accent);
 
   color-scheme: dark;
 }
@@ -65,6 +78,11 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+/* Prevent horizontal overflow on narrow screens */
+body {
+  overflow-x: hidden;
 }
 
 #root {

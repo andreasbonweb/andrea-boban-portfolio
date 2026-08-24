@@ -2,6 +2,7 @@
   padding: var(--section-padding);
   max-width: var(--max-width);
   margin: 0 auto;
+  background: var(--color-section-alt);
 }
 
 .about h2 {

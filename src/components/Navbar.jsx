@@ -20,7 +20,7 @@ function Navbar({ theme, onToggleTheme }) {
   return (
     <nav className="navbar">
       <div className="navbar-inner">
-        <a href="#hero" className="navbar-logo">AB</a>
+        <a href="/" className="navbar-logo" onClick={() => setMenuOpen(false)}>AB</a>
 
         <button
           className="navbar-hamburger"
