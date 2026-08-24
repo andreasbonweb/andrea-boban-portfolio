@@ -84,3 +84,4 @@ https://andrea-boban-portfolio.vercel.app/
 
 ## Proof note
 - Verified Home renders (200). Category routes (`/singing`, `/design`, `/writing`, `/others`) returned 404 before adding `vercel.json` rewrite to `index.html`. After deploying, category routes should load via SPA fallback.
+- Deployed-only test: category routes still 404, indicating Vercel did not apply latest `vercel.json` yet or served an older build.
